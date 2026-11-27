@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradio/
+flagged/
+.ipynb_checkpoints/
+# DistilBERT is 268 MB: host it on the Hugging Face Hub (see README) instead of committing it
+artifacts/distilbert/
+emotion_artifacts.zip

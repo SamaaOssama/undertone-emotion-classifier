@@ -1,0 +1,67 @@
+{
+  "max_len": 27,
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "joy",
+    "sadness",
+    "surprise"
+  ],
+  "emb_dim": 300,
+  "emb_file": "gensim:glove-wiki-gigaword-300",
+  "hf_max_len": 38,
+  "cfg": {
+    "batch_size": 128,
+    "epochs": 20,
+    "patience": 4,
+    "lr": 0.002,
+    "weight_decay": 1e-05,
+    "hidden": 128,
+    "dropout": 0.35,
+    "min_freq": 2,
+    "max_len_pct": 98,
+    "label_smoothing": 0.05,
+    "freeze_emb_epochs": 3,
+    "emb_lr_mult": 0.1,
+    "use_class_weights": true,
+    "hf_model": "distilbert-base-uncased",
+    "hf_epochs": 4,
+    "hf_lr": 3e-05,
+    "hf_batch": 32
+  },
+  "results": {
+    "LSTM": {
+      "accuracy": 0.7555806725063577,
+      "macro_f1": 0.6677409946321066,
+      "weighted_f1": 0.7611977138585626,
+      "params": 3115706.0,
+      "train_time_s": 30.487975597381592,
+      "infer_ms_per_1k": 71.25549176278915
+    },
+    "GRU": {
+      "accuracy": 0.7623622492229444,
+      "macro_f1": 0.6817992622198834,
+      "weighted_f1": 0.7655664158342894,
+      "params": 3060666.0,
+      "train_time_s": 21.339160442352295,
+      "infer_ms_per_1k": 67.78801386893284
+    },
+    "BiLSTM+Attention": {
+      "accuracy": 0.7646227747951398,
+      "macro_f1": 0.6777673527366758,
+      "weighted_f1": 0.7702260962188735,
+      "params": 3426938.0,
+      "train_time_s": 34.69285488128662,
+      "infer_ms_per_1k": 80.64436016530092
+    },
+    "DistilBERT": {
+      "accuracy": 0.8038994066120373,
+      "macro_f1": 0.7021280664198396,
+      "weighted_f1": 0.8060996146648467,
+      "params": 66958086.0,
+      "train_time_s": 278.5653519630432,
+      "infer_ms_per_1k": 661.4268988194052
+    }
+  }
+}

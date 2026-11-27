@@ -1,0 +1,6 @@
+gradio>=5.0
+torch>=2.2
+transformers>=4.40
+plotly>=5.20
+pandas>=2.0
+numpy>=1.24
